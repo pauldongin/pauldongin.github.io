@@ -12,5 +12,5 @@ redirect_from:
 <p><strong>Last updated:</strong> December 3, 2026</p>
 
 <p>
-  <a href="{{ base_path }}/files/cv.pdf?v=2026-12-03" class="btn btn--primary">Download PDF</a>
+  <a href="{{ base_path }}/files/cv.pdf?v=83bd99f1f890" class="btn btn--primary">Download PDF</a>
 </p>
